@@ -14,6 +14,7 @@
       "!site/dist",
       "!**/node_modules",
       "!docs",
+      "!site/src/assets/docs",
       "!**/*.cast",
       "!**/*.md",
       "!**/*.mdx",
