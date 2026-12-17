@@ -35,7 +35,7 @@ jobs:
             bun build --compile --target=bun-$t src/cli.tsx --outfile dist/brothy-$t
           done
           cd dist && sha256sum brothy-* > SHA256SUMS
-      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+      - uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           files: dist/*
           generate_release_notes: true
